@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="xposed_scope">
+        <item>notion.id</item>
+        <!--笔记-->
+        <item>com.miui.notes</item>
+        <!--小米创作-->
+        <item>com.miui.creation</item>
+        <item>com.microsoft.office.onenote</item>
+        <item>com.fluidtouch.noteshelf2</item>
+        <item>com.goodnotes.android.app</item>
+        <item>md.obsidian</item>
+    </string-array>
+</resources>
